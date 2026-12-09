@@ -159,7 +159,7 @@ location: "Corrupted Basin > Ringor's Cave"
 
   { name:"Pogar", type:"fixed",
 schedule:[{day:5,time:"22:00"}],
-image:"Pictures/Ringor.png",
+image:"Pictures/Pogar.png",
 info: "Level 70 Field Boss",
 location: "Corrupted Basin > Ringor's Cave"
 },
