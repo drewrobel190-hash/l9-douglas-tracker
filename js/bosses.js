@@ -158,14 +158,14 @@ location: "Corrupted Basin > Ringor's Cave"
 },
 
 { name:"Roderick", type:"fixed",
-schedule:[{day:5,time:"19:00"}],
+schedule:[{day:5,time:"17:00"}],
 image:"Pictures/Roderick.png",
 info: "Level 70 Field Boss",
 location: "Corrupted Basin > Roderick's Cave"
 },
 
 { name:"Auraq", type:"fixed",
-schedule:[{day:5,time:"22:00"},{day:3,time:"21:00"}],
+schedule:[{day:5,time:"19:00"},{day:3,time:"21:00"}],
 image:"Pictures/Auraq.png",
 info: "Level 70 Field Boss",
 location: "Corrupted Basin > Auraq's Cave"
