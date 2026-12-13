@@ -508,7 +508,7 @@ function restoreAdminSession(){
 const ATTENDANCE_SHEETS = {
     main: {
         id: "1JV3HBq2OX4OXYWDxRLxSwUPibQLPQywBjIK8dD4uN7U",
-        gid: "1398524970",
+        gid: "68230384",
         nameCol: 0,
         scoreCol: 2,
         label: "Main Guild",
